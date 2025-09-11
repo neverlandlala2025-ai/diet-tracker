@@ -1,145 +1,143 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
-<html>
+<!DOCTYPE html>
+<html lang="zh-CN">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  <meta http-equiv="Content-Style-Type" content="text/css">
-  <title></title>
-  <meta name="Generator" content="Cocoa HTML Writer">
-  <meta name="CocoaVersion" content="2487.7">
-  <style type="text/css">
-    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
-    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>记录饮食</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px; background-color: #f5f7fa; }
+        .header { display: flex; align-items: center; margin-bottom: 20px; }
+        .back-btn { color: #666; text-decoration: none; margin-right: 20px; font-size: 18px; }
+        h1 { color: #333; font-size: 20px; margin: 0; }
+        .container { background-color: white; border-radius: 16px; padding: 20px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); margin-bottom: 20px; }
+        .input-group { margin-bottom: 15px; }
+        label { display: block; margin-bottom: 5px; color: #666; font-size: 14px; }
+        input { width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 8px; box-sizing: border-box; }
+        button { width: 100%; padding: 12px; background-color: #4CD964; color: white; border: none; border-radius: 8px; font-weight: bold; cursor: pointer; margin-top: 10px; }
+        .food-list { margin-top: 20px; }
+        .food-item { display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid #eee; }
+        .total { margin-top: 15px; text-align: right; font-weight: bold; }
+    </style>
 </head>
 <body>
-<p class="p1">&lt;!DOCTYPE html&gt;</p>
-<p class="p1">&lt;html lang="zh-CN"&gt;</p>
-<p class="p1">&lt;head&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;记录饮食</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;style&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>body { font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px; background-color: #f5f7fa; }</p>
-<p class="p1"><span class="Apple-converted-space">        </span>.header { display: flex; align-items: center; margin-bottom: 20px; }</p>
-<p class="p1"><span class="Apple-converted-space">        </span>.back-btn { color: #666; text-decoration: none; margin-right: 20px; font-size: 18px; }</p>
-<p class="p1"><span class="Apple-converted-space">        </span>h1 { color: #333; font-size: 20px; margin: 0; }</p>
-<p class="p1"><span class="Apple-converted-space">        </span>.container { background-color: white; border-radius: 16px; padding: 20px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); margin-bottom: 20px; }</p>
-<p class="p1"><span class="Apple-converted-space">        </span>.input-group { margin-bottom: 15px; }</p>
-<p class="p1"><span class="Apple-converted-space">        </span>label { display: block; margin-bottom: 5px; color: #666; font-size: 14px; }</p>
-<p class="p1"><span class="Apple-converted-space">        </span>input { width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 8px; box-sizing: border-box; }</p>
-<p class="p1"><span class="Apple-converted-space">        </span>button { width: 100%; padding: 12px; background-color: #4CD964; color: white; border: none; border-radius: 8px; font-weight: bold; cursor: pointer; margin-top: 10px; }</p>
-<p class="p1"><span class="Apple-converted-space">        </span>.food-list { margin-top: 20px; }</p>
-<p class="p1"><span class="Apple-converted-space">        </span>.food-item { display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid #eee; }</p>
-<p class="p1"><span class="Apple-converted-space">        </span>.total { margin-top: 15px; text-align: right; font-weight: bold; }</p>
-<p class="p2"><span class="Apple-converted-space">    </span></p>
-<p class="p2"><br></p>
-<p class="p1">&lt;body&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="header"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;a href="index.html" class="back-btn"&gt;← 返回</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;h1&gt;记录午餐</p>
-<p class="p2"><span class="Apple-converted-space">    </span></p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="container"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="input-group"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;label for="food-name"&gt;食物名称</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;input type="text" id="food-name" placeholder="例如：米饭"&gt;</p>
-<p class="p2"><span class="Apple-converted-space">        </span></p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="input-group"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;label for="food-weight"&gt;重量 (克)</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;input type="number" id="food-weight" placeholder="例如：100" value="100"&gt;</p>
-<p class="p2"><span class="Apple-converted-space">        </span></p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="input-group"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;label for="food-calory"&gt;热量 (kcal/100g)</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;input type="number" id="food-calory" placeholder="例如：116"&gt;</p>
-<p class="p2"><span class="Apple-converted-space">        </span></p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;button onclick="addFood()"&gt;添加食物</p>
-<p class="p2"><span class="Apple-converted-space">    </span></p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="container"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;h2&gt;已添加食物</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="food-list" class="food-list"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="food-item"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;span&gt;暂无食物</p>
-<p class="p2"><span class="Apple-converted-space">            </span></p>
-<p class="p2"><span class="Apple-converted-space">        </span></p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="total"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>总热量：&lt;span id="total-calory"&gt;0 kcal</p>
-<p class="p2"><span class="Apple-converted-space">        </span></p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;button onclick="saveMeal()"&gt;保存记录</p>
-<p class="p2"><span class="Apple-converted-space">    </span></p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;script&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>// 常用食物热量数据库</p>
-<p class="p1"><span class="Apple-converted-space">        </span>const commonFoods = {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>'米饭': 116, '面条': 109, '馒头': 223, '鸡蛋': 144, '牛奶': 54,</p>
-<p class="p1"><span class="Apple-converted-space">            </span>'苹果': 53, '猪肉': 395, '牛肉': 125, '鸡肉': 167, '蔬菜': 20</p>
-<p class="p1"><span class="Apple-converted-space">        </span>};</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>// 自动填充热量</p>
-<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('food-name').addEventListener('input', function(e) {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const name = e.target.value;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>if (commonFoods[name]) {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>document.getElementById('food-calory').value = commonFoods[name];</p>
-<p class="p1"><span class="Apple-converted-space">            </span>}</p>
-<p class="p1"><span class="Apple-converted-space">        </span>});</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>let totalCalory = 0;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>function addFood() {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const name = document.getElementById('food-name').value;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const weight = parseFloat(document.getElementById('food-weight').value);</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const caloryPer100g = parseFloat(document.getElementById('food-calory').value);</p>
-<p class="p2"><span class="Apple-converted-space">            </span></p>
-<p class="p1"><span class="Apple-converted-space">            </span>if (!name || !weight || !caloryPer100g) {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>alert('请填写所有字段');</p>
-<p class="p1"><span class="Apple-converted-space">                </span>return;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>}</p>
-<p class="p2"><span class="Apple-converted-space">            </span></p>
-<p class="p1"><span class="Apple-converted-space">            </span>const calory = Math.round(weight * caloryPer100g / 100);</p>
-<p class="p1"><span class="Apple-converted-space">            </span>totalCalory += calory;</p>
-<p class="p2"><span class="Apple-converted-space">            </span></p>
-<p class="p1"><span class="Apple-converted-space">            </span>const foodList = document.getElementById('food-list');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>foodList.innerHTML = `</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="food-item"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span&gt;${name} (${weight}g)</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span&gt;${calory} kcal</p>
-<p class="p2"><span class="Apple-converted-space">                </span></p>
-<p class="p1"><span class="Apple-converted-space">            </span>` + foodList.innerHTML;</p>
-<p class="p2"><span class="Apple-converted-space">            </span></p>
-<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('total-calory').textContent = totalCalory;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('food-name').value = '';</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>async function saveMeal() {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const userId = "test-user";</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const foods = Array.from(document.querySelectorAll('.food-item:not(:first-child)'))</p>
-<p class="p1"><span class="Apple-converted-space">                </span>.map(item =&gt; ({</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>name: item.querySelector('span:first-child').textContent.split(' (')[0],</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>weight: parseInt(item.querySelector('span:first-child').textContent.match(/\((\d+)g\)/)[1]),</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>calory: parseInt(item.querySelector('span:last-child').textContent)</p>
-<p class="p1"><span class="Apple-converted-space">                </span>}));</p>
-<p class="p2"><span class="Apple-converted-space">            </span></p>
-<p class="p1"><span class="Apple-converted-space">            </span>if (foods.length === 0) {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>alert('请先添加食物');</p>
-<p class="p1"><span class="Apple-converted-space">                </span>return;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>}</p>
-<p class="p2"><span class="Apple-converted-space">            </span></p>
-<p class="p1"><span class="Apple-converted-space">            </span>try {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>const response = await fetch('/.netlify/functions/save-meal', {</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>method: 'POST',</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>headers: { 'Content-Type': 'application/json' },</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>body: JSON.stringify({ userId, foods, totalCalory })</p>
-<p class="p1"><span class="Apple-converted-space">                </span>});</p>
-<p class="p2"><span class="Apple-converted-space">                </span></p>
-<p class="p1"><span class="Apple-converted-space">                </span>if (response.ok) {</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>alert('记录保存成功！');</p>
-<p class="p1"><span class="Apple-converted-space">                </span>} else {</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>alert('保存失败：' + await response.text());</p>
-<p class="p1"><span class="Apple-converted-space">                </span>}</p>
-<p class="p1"><span class="Apple-converted-space">            </span>} catch (error) {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>alert('网络错误：' + error.message);</p>
-<p class="p1"><span class="Apple-converted-space">            </span>}</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><span class="Apple-converted-space">    </span></p>
+    <div class="header">
+        <a href="index.html" class="back-btn">← 返回</a>
+        <h1>记录午餐</h1>
+    </div>
+
+    <div class="container">
+        <div class="input-group">
+            <label for="food-name">食物名称</label>
+            <input type="text" id="food-name" placeholder="例如：米饭">
+        </div>
+        <div class="input-group">
+            <label for="food-weight">重量 (克)</label>
+            <input type="number" id="food-weight" placeholder="例如：100" value="100">
+        </div>
+        <div class="input-group">
+            <label for="food-calory">热量 (kcal/100g)</label>
+            <input type="number" id="food-calory" placeholder="例如：116">
+        </div>
+        <button onclick="addFood()">添加食物</button>
+    </div>
+
+    <div class="container">
+        <h2>已添加食物</h2>
+        <div id="food-list" class="food-list">
+            <div class="food-item" id="empty-food">
+                <span>暂无食物</span>
+                <span></span>
+            </div>
+        </div>
+        <div class="total">
+            总热量：<span id="total-calory">0 kcal</span>
+        </div>
+        <button onclick="saveMeal()">保存记录</button>
+    </div>
+
+    <script>
+        // 常用食物热量数据库
+        const commonFoods = {
+            '米饭': 116, '面条': 109, '馒头': 223, '鸡蛋': 144, '牛奶': 54,
+            '苹果': 53, '猪肉': 395, '牛肉': 125, '鸡肉': 167, '蔬菜': 20
+        };
+
+        // 自动填充热量
+        document.getElementById('food-name').addEventListener('input', function(e) {
+            const name = e.target.value;
+            if (commonFoods[name]) {
+                document.getElementById('food-calory').value = commonFoods[name];
+            }
+        });
+
+        let foods = [];
+        let totalCalory = 0;
+
+        function renderFoodList() {
+            const foodList = document.getElementById('food-list');
+            if (foods.length === 0) {
+                foodList.innerHTML = `
+                    <div class="food-item" id="empty-food">
+                        <span>暂无食物</span>
+                        <span></span>
+                    </div>
+                `;
+            } else {
+                foodList.innerHTML = foods.map(f =>
+                    `<div class="food-item">
+                        <span>${f.name} (${f.weight}g)</span>
+                        <span>${f.calory} kcal</span>
+                    </div>`
+                ).join('');
+            }
+            document.getElementById('total-calory').textContent = totalCalory + ' kcal';
+        }
+
+        function addFood() {
+            const name = document.getElementById('food-name').value.trim();
+            const weight = parseFloat(document.getElementById('food-weight').value);
+            const caloryPer100g = parseFloat(document.getElementById('food-calory').value);
+
+            if (!name || isNaN(weight) || isNaN(caloryPer100g) || weight <= 0 || caloryPer100g <= 0) {
+                alert('请填写所有字段，并确保数值有效');
+                return;
+            }
+
+            const calory = Math.round(weight * caloryPer100g / 100);
+            totalCalory += calory;
+            foods.push({ name, weight, calory });
+
+            renderFoodList();
+
+            document.getElementById('food-name').value = '';
+            document.getElementById('food-calory').value = '';
+            document.getElementById('food-weight').value = 100;
+        }
+
+        async function saveMeal() {
+            const userId = "test-user";
+            if (foods.length === 0) {
+                alert('请先添加食物');
+                return;
+            }
+            try {
+                const response = await fetch('/.netlify/functions/save-meal', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ userId, foods, totalCalory })
+                });
+                if (response.ok) {
+                    alert('记录保存成功！');
+                } else {
+                    alert('保存失败：' + await response.text());
+                }
+            } catch (error) {
+                alert('网络错误：' + error.message);
+            }
+        }
+
+        // 初始化渲染
+        renderFoodList();
+    </script>
 </body>
 </html>
